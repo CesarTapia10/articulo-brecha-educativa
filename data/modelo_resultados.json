@@ -1,0 +1,37 @@
+{
+  "datos": "ENAHO 2023-2025, adultos 25+, 198335 registros, 70/30 train/test, ponderado con FACTOR07",
+  "modelo": "DecisionTreeClassifier(max_depth=6, min_samples_leaf=200, random_state=42)",
+  "exactitud_pct": 73.6,
+  "exactitud_balanceada_pct": 72.6,
+  "linea_base_pct": 58.2,
+  "recall_no_termino_pct": 66.9,
+  "precision_no_termino_pct": 69.0,
+  "registros_prueba": 59501,
+  "matriz_confusion_pct_por_fila": {
+    "filas": [
+      "Real: no terminó",
+      "Real: sí terminó"
+    ],
+    "columnas": [
+      "Predijo: no terminó",
+      "Predijo: sí terminó"
+    ],
+    "valores": [
+      [
+        66.9,
+        33.1
+      ],
+      [
+        21.6,
+        78.4
+      ]
+    ]
+  },
+  "importancia_pct": {
+    "Área (urbano/rural)": 37.1,
+    "Edad": 37.0,
+    "Lengua materna": 13.2,
+    "Departamento": 8.7,
+    "Sexo": 4.0
+  }
+}
